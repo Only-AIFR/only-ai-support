@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suppression de compte - AI Dating App</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #4a5568;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.2em;
+        }
+        .info-box {
+            background: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .warning {
+            background: #fed7d7;
+            border-color: #feb2b2;
+            color: #9b2c2c;
+        }
+        .form-group {
+            margin: 20px 0;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #4a5568;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+            box-sizing: border-box;
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        .submit-btn {
+            background: #e53e3e;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.3s;
+        }
+        .submit-btn:hover {
+            background: #c53030;
+        }
+        .contact-info {
+            text-align: center;
+            margin-top: 30px;
+            color: #718096;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🗑️ Suppression de compte</h1>
+        
+        <div class="info-box">
+            <h3>📱 AI Dating App</h3>
+            <p>Cette page vous permet de demander la suppression complète de votre compte et de toutes vos données personnelles.</p>
+        </div>
+
+        <div class="info-box warning">
+            <h3>⚠️ Attention</h3>
+            <p><strong>Cette action est irréversible.</strong> Toutes vos données seront définitivement supprimées :</p>
+            <ul>
+                <li>Votre profil et informations personnelles</li>
+                <li>Tous vos messages et conversations</li>
+                <li>Vos photos uploadées</li>
+                <li>Votre historique d'utilisation</li>
+                <li>Vos achats et crédits</li>
+            </ul>
+        </div>
+
+        <form action="mailto:support@only-ai.fr" method="post" enctype="text/plain">
+            <div class="form-group">
+                <label for="email">📧 Adresse email du compte à supprimer :</label>
+                <input type="email" id="email" name="email" required placeholder="votre@email.com">
+            </div>
+
+            <div class="form-group">
+                <label for="reason">💭 Raison de la suppression (optionnel) :</label>
+                <textarea id="reason" name="reason" rows="4" placeholder="Dites-nous pourquoi vous souhaitez supprimer votre compte..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" required style="width: auto; margin-right: 8px;">
+                    Je confirme vouloir supprimer définitivement mon compte et toutes mes données
+                </label>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                🗑️ Demander la suppression de mon compte
+            </button>
+        </form>
+
+        <div class="contact-info">
+            <h3>📞 Besoin d'aide ?</h3>
+            <p>Contactez notre support : <strong>support@only-ai.fr</strong></p>
+            <p><small>Traitement sous 48-72h ouvrées</small></p>
+        </div>
+    </div>
+
+    <script>
+        // Simple validation
+        document.querySelector('form').addEventListener('submit', function(e) {
+            const email = document.getElementById('email').value;
+            const checkbox = document.querySelector('input[type="checkbox"]');
+            
+            if (!email || !checkbox.checked) {
+                e.preventDefault();
+                alert('Veuillez remplir tous les champs obligatoires.');
+            }
+        });
+    </script>
+</body>
+</html>
